@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Green Light Updates</title>
+    <link>https://github.com/jersey-mike/green-light-releases</link>
+    <description>Signed release feed for Green Light.</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.1.0</title>
+      <pubDate>Thu, 03 Dec 2026 03:34:21 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Version 0.1.0</h3><ul><li>Initial Green Light Mac app backed by the firm Client Portal REST API and PostgreSQL 16.</li><li>Microsoft Entra ID SSO sign-in (`greenlight://oauth/entra`) with Keychain token storage and silent refresh.</li><li>Per-staff MyCase OAuth brokered through the firm portal (zero `client_secret` on Macs).</li><li>Hardened Runtime, Developer ID signing, and Apple notarization.</li></ul>]]></description>
+      <enclosure url="https://github.com/jersey-mike/green-light-releases/releases/download/v0.1.0/Green-Light-0.1.0.zip" sparkle:edSignature="xWN8K12pfa6bG5KWj5WLxmN/oVNU/ZfFM2r82tBx+22JvDY5IJeJTHxR2tF+fESlbSo5t4zCj4a3h9qHyYO2Cg==" length="25706953" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
